@@ -20,8 +20,8 @@ effet sur le bilan, le questionnaire guidé et le suivi mensuel d'une startup mo
 
 ## 1. Lancer la démo
 
-Le dépôt est organisé en deux dossiers : **`code/`** (l'application, les tests, les scripts) et **`video/`**
-(la vidéo de démonstration). Toutes les commandes se lancent **depuis `code/`** :
+Le dépôt est organisé ainsi : **`code/`** (l'application, les tests, les scripts), **`video/`** (la vidéo de
+démonstration), **`pdf/`** (le pitch en PDF) et **`pptx/`** (le pitch en PowerPoint). Toutes les commandes se lancent **depuis `code/`** :
 ```bash
 cd code
 ```
@@ -100,6 +100,7 @@ l'exécuter ; sinon elle est refusée et journalisée.
 
 ```
 video/demo_comptfy.mp4       vidéo de démonstration (2 min 30)
+pdf/  pptx/                  présentation du pitch (PDF et PowerPoint)
 code/                        toute l'application ; les chemins ci-dessous sont relatifs à code/
 app.py                  tableau de bord (Streamlit)
 pipeline/agent.py       l'agent : étapes, actions autorisées, boucle des pièces manquantes
