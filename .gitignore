@@ -1,0 +1,43 @@
+# --- Secrets : ne jamais publier ---
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.key
+*.pem
+
+# --- Données générées (base, coffre-fort, PDF de démo, e-mails envoyés) ---
+# Tout est recréé par : python scripts/seed_scenarios.py --reset
+data/
+*.db
+*.sqlite
+*.sqlite3
+vault.enc
+*.enc
+
+# --- Environnements Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Éditeurs et systèmes ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Fichiers lourds de travail ---
+*.mp4
+*.mov
+*.webm
+*.zip

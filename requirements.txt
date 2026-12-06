@@ -1,0 +1,13 @@
+streamlit>=1.50
+pymupdf>=1.24
+pydantic>=2.6
+reportlab>=4.0
+cryptography>=42
+python-dotenv>=1.0
+pandas>=2.1
+plotly>=5.20
+openai>=1.30
+pillow>=10
+pytest>=8
+arabic-reshaper>=3.0      # only to generate the Arabic test PDFs
+python-bidi>=0.4
