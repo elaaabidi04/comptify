@@ -36,8 +36,9 @@ htmlcov/
 Thumbs.db
 desktop.ini
 
-# --- Fichiers lourds de travail ---
+# --- Fichiers lourds de travail (la vidéo de démo du dossier video/ est publiée) ---
 *.mp4
 *.mov
 *.webm
 *.zip
+!video/*.mp4

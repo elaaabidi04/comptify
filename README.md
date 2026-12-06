@@ -11,6 +11,11 @@ validation du comptable.
 
 Toutes les données de ce dépôt sont **fictives**.
 
+🎬 **Vidéo de démonstration (2 min 30)** : [video/demo_comptfy.mp4](video/demo_comptfy.mp4), à utiliser si la démo en direct échoue.
+Elle montre : le traitement d'un dossier et les problèmes détectés dans les pièces (total incohérent, scan illisible,
+prompt injection, devis expiré, doublon), une facture et des e-mails en arabe, les recommandations chiffrées avec leur
+effet sur le bilan, le questionnaire guidé et le suivi mensuel d'une startup mois par mois.
+
 ---
 
 ## 1. Lancer la démo
