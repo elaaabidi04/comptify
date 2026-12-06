@@ -20,6 +20,12 @@ effet sur le bilan, le questionnaire guidé et le suivi mensuel d'une startup mo
 
 ## 1. Lancer la démo
 
+Le dépôt est organisé en deux dossiers : **`code/`** (l'application, les tests, les scripts) et **`video/`**
+(la vidéo de démonstration). Toutes les commandes se lancent **depuis `code/`** :
+```bash
+cd code
+```
+
 **Windows**
 ```bat
 run.bat
@@ -33,7 +39,7 @@ Ou manuellement :
 python -m venv .venv && .venv\Scripts\activate        # Windows (macOS/Linux : source .venv/bin/activate)
 pip install -r requirements.txt
 copy .env.example .env                                 # (cp sous macOS/Linux)
-python scripts/generate_demo_data.py
+python scripts/seed_scenarios.py --reset               # scénarios complets de la démo (données fictives)
 streamlit run app.py
 ```
 Le tableau de bord s'ouvre sur http://localhost:8501. Le bouton **« Réinitialiser la démo »** (barre latérale) remet tout à zéro.
@@ -43,7 +49,7 @@ l'ordinateur). Pour utiliser un modèle de langage, voir §5.
 
 **Tests**
 ```bash
-python -m pytest -q            # 11 tests : parcours complet, sécurité, tableau de bord
+python -m pytest -q            # 13 tests : parcours complet, sécurité, tableau de bord, arabe
 python scripts/evaluate.py     # mesures du prototype (voir §7)
 ```
 
@@ -93,6 +99,8 @@ l'exécuter ; sinon elle est refusée et journalisée.
 | Rédiger les e-mails autour des chiffres | Modifier un chiffre pour qu'un contrôle passe |
 
 ```
+video/demo_comptfy.mp4       vidéo de démonstration (2 min 30)
+code/                        toute l'application ; les chemins ci-dessous sont relatifs à code/
 app.py                  tableau de bord (Streamlit)
 pipeline/agent.py       l'agent : étapes, actions autorisées, boucle des pièces manquantes
 pipeline/approval.py    validation du comptable, envoi, anti-doublon, rejet, demande au client
